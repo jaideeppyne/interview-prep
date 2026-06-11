@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
+
+# Java build artifacts (source is canonical; recompile with javac)
+*.class
+
+# Local env
+.env
+.env.*
